@@ -7,7 +7,9 @@ from langchain.chains import RetrievalQA
 from langchain.llms import HuggingFacePipeline
 from transformers import AutoTokenizer, AutoModelForCausalLM, pipeline
 from transformers import AutoModelForSeq2SeqLM
-
+"""
+This script implements a Retrieval-Augmented Generation (RAG) chatbot using local PDF documents and a local language model.
+It uses LangChain for document handling and FAISS for vector storage."""
 # Get the current script's directory
 pdf_folder_path = os.path.dirname(os.path.abspath(__file__))
 
